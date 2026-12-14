@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# macOS and editor files
+.DS_Store
+*.swp
+
+# Never commit data, downloads or credentials (the data are licensed and live outside this folder anyway)
+*.csv
+*.parquet
+*.xlsx
+*.docx
+wrds_username.txt
+.pgpass

@@ -1,0 +1,25 @@
+# Python packages used by the replication scripts, with the versions the thesis results were produced with.
+# Python 3.12.6 (macOS). Install with:  python3 -m pip install -r requirements.txt
+# Written 8 Dec 2026 from the installed versions on the machine that ran the scripts.
+
+# data handling (all scripts)
+pandas==2.2.3
+numpy==2.2.3
+pyarrow==21.0.0          # reads and writes .parquet files (earnings calls, claim scores, Trucost)
+openpyxl==3.1.5          # writes figure_data.xlsx (script 12)
+scipy==1.18.1            # needed by statsmodels; builds older than 1.16 fail on recent macOS
+
+# data download (scripts 01-03, 05, 06: LSEG Workspace must be open and logged in; script 14: WRDS account)
+lseg-data==2.1.1
+psycopg2-binary==2.9.13
+
+# classification of environmental claims (script 04)
+torch==2.14.1            # script 04 uses the Apple GPU (device="mps"); use "cuda" or "cpu" on other machines
+transformers==5.19.0     # model climatebert/environmental-claims, revision 9ce1fe309ed7088a2f0b7af422eb44107c335b99
+
+# regressions, tables and figures (scripts 07-15)
+pyfixest==0.60.0
+formulaic==1.2.2         # formula handling used by pyfixest
+statsmodels==0.15.0      # variance inflation factors (script 09)
+matplotlib==3.10.0
+python-docx==1.2.0

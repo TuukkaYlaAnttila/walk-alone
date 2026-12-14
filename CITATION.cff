@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the thesis."
+title: "Walk alone: Greenwashing and the cost of debt – replication code"
+type: software
+authors:
+  - family-names: "Ylä-Anttila"
+    given-names: "Tuukka"
+    affiliation: "Aalto University School of Business"
+version: "1.0"
+license: MIT
+abstract: >-
+  Code for the master's thesis "Walk alone: Greenwashing and the cost of debt" (Aalto University School of
+  Business, Master's Programme in Accounting). It builds the data set from LSEG, S&P Global Trucost and earnings
+  call transcripts, classifies environmental claims with ClimateBERT's environmental claim detection model, and
+  produces every table and figure of the thesis. No data are included.
+keywords:
+  - greenwashing
+  - cost of debt
+  - environmental claims
+  - carbon emissions
+  - earnings calls
+  - ESG
